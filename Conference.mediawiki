@@ -1,0 +1,24 @@
+{| class="wikitable" style="margin-left: auto; margin-right: auto; border: none;"
+|+ Top Conferences for Machine Learning & Arti. Intelligence
+! H5-index
+! Publisher
+! Conference Details
+! Deadline
+! Location
+! Date
+! Site
+|-
+| 240 || IEEE || CVPR || Nov 16, 2020 || US || Jun 21, 2021 || [http://cvpr2021.thecvf.com/ link]
+|-
+| 169 || NIPSF || NeurIPS || - || - || - || -
+|-
+| 137 || Springer|| ECCV || - || - || - || -
+|-
+| 135 || PMLR || ICML || - || Austria || Jul 18, 2021 || [https://icml.cc/Conferences/2021 link]
+|-
+
+|}
+<br />
+■ Reference
+
+http://www.guide2research.com/topconf/machine-learning
