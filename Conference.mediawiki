@@ -16,7 +16,9 @@
 |-
 | 135 || PMLR || ICML || - || Austria || Jul 18, 2021 || [https://icml.cc/Conferences/2021 link]
 |-
-
+| 129 || IEEE || ICCV || Mar 10, 2021 || Canada|| Oct 11, 2021 || [http://iccv2021.thecvf.com/home link]
+|-
+| 106 || AAAI || AAAI || - || Online|| Feb 2, 2021 || [https://aaai.org/Conferences/AAAI-21/ link]
 |}
 <br />
 ■ Reference
